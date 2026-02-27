@@ -1,5 +1,5 @@
 [project]
-name = "warnerco-robotics-schematica"
+name = "iflow-mcp_timothywarner-org-warnerco-robotics-schematica"
 version = "1.0.0"
 description = "WARNERCO Robotics Schematica - Agentic robot schematics system with semantic memory"
 readme = "README.md"
@@ -41,7 +41,7 @@ warnerco-serve = "app.main:run_server"
 
 # Poetry compatibility (reads from [project] above)
 [tool.poetry]
-name = "warnerco-robotics-schematica"
+name = "iflow-mcp_timothywarner-org-warnerco-robotics-schematica"
 version = "1.0.0"
 description = "WARNERCO Robotics Schematica - Agentic robot schematics system with semantic memory"
 authors = ["WARNERCO <engineering@warnerco.io>"]
